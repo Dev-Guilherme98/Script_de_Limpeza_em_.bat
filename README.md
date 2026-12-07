@@ -1,4 +1,4 @@
-# Script de Limpeza em .bat
+# Script de Limpeza em batch
 
 Comecei criando um arquivo em lote (.bat) e organizei o script em 6 partes:
 
